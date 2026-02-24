@@ -1,4 +1,5 @@
 import localFont from "next/font/local";
+import Header from "./components/Header";
 import "./globals.css";
 
 const geistSans = localFont({
@@ -20,10 +21,14 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
+      <body className="bg-gray-200 px-5">
+        <main className="mx-auto rounded bg-white max-w-5xl px-5 min-h-[100dvh]">
+          <div className="p-8">
+            <h1 className="text-gray-800">Patterns and best Practices</h1>
+            <Header />
+          </div>
+          <div className="px-8">{children}</div>
+        </main>
       </body>
     </html>
   );
