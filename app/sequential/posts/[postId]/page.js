@@ -4,7 +4,7 @@ import getPostComments from "@/api/getPostsComments";
 const SinglePost = async ({ params: { postId } }) => {
   const post = await getPost(postId);
   const comments = await getPostComments(postId);
-  console.log("Post", post);
+
   return (
     <div className="p-8">
       <h2 className="text-slate-800">{post.title}</h2>
