@@ -22,7 +22,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className="bg-gray-200 px-5">
-        <main className="mx-auto rounded bg-white max-w-5xl px-5 min-h-[100dvh]">
+        <main className="mx-auto rounded bg-white max-w-6xl px-5 min-h-[100dvh]">
           <div className="p-8">
             <h1 className="text-gray-800">Patterns and best Practices</h1>
             <Header />
